@@ -1,0 +1,13 @@
+{
+  "name": "آرشیویار | ArchiveYar",
+  "short_name": "آرشیویار",
+  "description": "مدیریت و دسته‌بندی فایل‌ها و انتقال امن به Google Drive",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f6fa",
+  "theme_color": "#123c62",
+  "icons": []
+}
